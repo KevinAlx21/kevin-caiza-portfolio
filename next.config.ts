@@ -1,8 +1,7 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  reactCompiler: true,
+  // Aquí puedes poner otras cosas en el futuro si quieres
 };
 
 export default nextConfig;
